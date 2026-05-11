@@ -3,72 +3,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anmei Cookware - Professional Stainless Steel Cookware Manufacturer</title>
-    <meta name="description" content="Anmei Cookware: Professional manufacturer of stainless steel cookware, kitchenware sets. OEM & ODM custom service, factory direct, high quality.">
-    <link rel="stylesheet" href="style.css">
+    <title>Anmei Cookware - Stainless Steel Cookware Manufacturer</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+        body{color:#333;line-height:1.6;}
+        .container{width:90%;max-width:1200px;margin:auto;}
+
+        /* 导航 */
+        nav{background:#222;padding:1rem 0;}
+        nav .container{display:flex;justify-content:space-between;align-items:center;}
+        .logo{color:#fff;font-size:22px;font-weight:bold;}
+        .nav-links a{color:#fff;text-decoration:none;margin-left:25px;}
+
+        /* 横幅 */
+        .hero{background:#555 url('') center/cover no-repeat;height:500px;display:flex;align-items:center;color:#fff;text-align:center;}
+        .hero h1{font-size:42px;margin-bottom:15px;}
+        .hero p{font-size:18px;margin-bottom:30px;}
+        .btn{background:#d87030;color:#fff;padding:12px 30px;text-decoration:none;border-radius:3px;}
+
+        /* 产品板块 */
+        .section{padding:60px 0;}
+        .section-title{text-align:center;font-size:32px;margin-bottom:50px;color:#222;}
+        .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+        .product-card{border:1px solid #eee;padding:20px;text-align:center;}
+        .product-card h3{margin:15px 0;}
+        .product-card p{color:#666;margin-bottom:20px;}
+
+        /* 优势 */
+        .why-us{background:#f8f8f8;}
+        .advantage-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center;}
+        .adv-item h4{margin:15px 0;font-size:18px;}
+
+        /* 关于我们 */
+        .about-text{max-width:800px;margin:auto;text-align:center;font-size:17px;color:#555;}
+
+        /* 底部 */
+        footer{background:#222;color:#fff;padding:40px 0;text-align:center;}
+        footer p{margin:10px 0;}
+
+        /* 适配手机 */
+        @media(max-width:768px){
+            .product-grid,.advantage-grid{grid-template-columns:1fr;}
+            .hero h1{font-size:28px;}
+            .nav-links a{margin:0 10px;}
+        }
+    </style>
 </head>
 <body>
-
-<div class="header">
-    <div class="logo">ANMEI COOKWARE</div>
-    <div class="nav">
-        <a href="#home">Home</a>
-        <a href="#products">Products</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact</a>
-    </div>
-</div>
-
-<div class="banner" id="home">
-    <h1>Professional Stainless Steel Cookware Manufacturer</h1>
-    <p>High Quality • Factory Direct • OEM & ODM Service</p>
-    <a class="btn" href="#contact">Send Inquiry Now</a>
-</div>
-
-<div class="section" id="products">
-    <h2>Our Products</h2>
-    <div class="products">
-        <div class="product">
-            <div class="p-img"></div>
-            <h3>Stainless Steel Cookware Set</h3>
-            <p>Durable, heat evenly, suitable for all stoves.</p>
-        </div>
-        <div class="product">
-            <div class="p-img"></div>
-            <h3>Kitchen Pot & Pan</h3>
-            <p>Food grade material, easy to clean.</p>
-        </div>
-        <div class="product">
-            <div class="p-img"></div>
-            <h3>Custom Cookware</h3>
-            <p>Accept OEM & ODM customization.</p>
+<!-- 导航 -->
+<nav>
+    <div class="container">
+        <div class="logo">Anmei Cookware</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
         </div>
     </div>
-</div>
+</nav>
 
-<div class="section" id="about">
-    <h2>About Anmei Cookware</h2>
-    <p>Anmei Cookware is a professional manufacturer engaged in R&D, production and sales of stainless steel kitchenware. We have rich experience, advanced equipment and strict quality control.</p>
-    <p>Our products are exported to Europe, America, Middle East, Asia and other regions.</p>
-</div>
-
-<div class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <form action="https://formsubmit.co/lucy.ni@anmeicookware.com" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <textarea name="message" placeholder="Your Inquiry" required></textarea>
-        <button type="submit">Send Inquiry</button>
-    </form>
-
-    <div class="whatsapp">
-        <a href="https://wa.me/8613916054985" target="_blank">Chat on WhatsApp</a>
+<!-- 横幅 -->
+<section class="hero">
+    <div class="container">
+        <h1>Professional Stainless Steel Cookware Manufacturer</h1>
+        <p>OEM & ODM Custom Kitchenware Supplier | Factory Direct Price</p>
+        <a href="contact.html" class="btn">Request A Quote</a>
     </div>
-</div>
+</section>
 
-<div class="footer">
-    <p>&copy; 2025 Anmei Cookware. All rights reserved.</p>
-</div>
+<!-- 产品板块 -->
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Our Product Lines</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <h3>Stainless Steel Cookware Sets</h3>
+                <p>Food grade 304/316 stainless steel<br>Fast even heating<br>Suitable for all stoves</p>
+                <a href="products.html" class="btn">View Details</a>
+            </div>
+            <div class="product-card">
+                <h3>Pots & Pans Collection</h3>
+                <p>Multiple sizes for home & hotel<br>Mirror & brushed surface<br>Easy to clean</p>
+                <a href="products.html" class="btn">View Details</a>
+            </div>
+            <div class="product-card">
+                <h3>OEM / ODM Custom Cookware</h3>
+                <p>Custom logo,size,package<br>Private label service<br>Low MOQ bulk order</p>
+                <a href="contact.html" class="btn">Custom Now</a>
+            </div>
+        </div>
+    </div>
+</section>
 
+<!-- 优势 -->
+<section class="section why-us">
+    <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <div class="advantage-grid">
+            <div class="adv-item">
+                <h4>Factory Direct Supply</h4>
+                <p>No middleman,competitive price</p>
+            </div>
+            <div class="adv-item">
+                <h4>Strict Quality Control</h4>
+                <p>100% inspection before shipment</p>
+            </div>
+            <div class="adv-item">
+                <h4>Rich Export Experience</h4>
+                <p>Export to Europe,America,Southeast Asia</p>
+            </div>
+            <div class="adv-item">
+                <h4>24h Professional Support</h4>
+                <p>Fast reply & reliable service</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 关于我们 -->
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">About Us</h2>
+        <p class="about-text">
+            Anmei Cookware is a professional kitchenware manufacturer located in Shanghai Chongming Island.
+            We focus on stainless steel cookware development, production and OEM customization.
+            With complete production lines and strict quality system, we supply reliable products for global buyers, brands and distributors.
+        </p>
+    </div>
+</section>
+
+<!-- 底部 -->
+<footer>
+    <div class="container">
+        <h3>Ready To Start Your Custom Project?</h3>
+        <p>Email: sale@anmeicookware.com</p>
+        <p>WhatsApp: +86 13611862868</p>
+        <p>Address: Chongming Island, Shanghai, China</p>
+    </div>
+</footer>
 </body>
 </html>
