@@ -1,146 +1,403 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anmei Cookware - Stainless Steel Cookware Manufacturer</title>
-    <style>
-        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
-        body{color:#333;line-height:1.6;}
-        .container{width:90%;max-width:1200px;margin:auto;}
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Shanghai Anmei Metal Products Co., Ltd. provides OEM cookware development, sampling and production for brands, importers and distributors."
+    />
+    <meta name="theme-color" content="#eef2f5" />
+    <title>ANMEI Cookware | OEM Cookware Manufacturer Since 2001</title>
+    <link rel="preload" href="assets/hero-cookware.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        /* 导航 */
-        nav{background:#222;padding:1rem 0;}
-        nav .container{display:flex;justify-content:space-between;align-items:center;}
-        .logo{color:#fff;font-size:22px;font-weight:bold;}
-        .nav-links a{color:#fff;text-decoration:none;margin-left:25px;}
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="ANMEI home">
+          <img src="assets/anmei-logo.png" alt="ANMEI" />
+        </a>
 
-        /* 横幅 */
-        .hero{background:#555 url('') center/cover no-repeat;height:500px;display:flex;align-items:center;color:#fff;text-align:center;}
-        .hero h1{font-size:42px;margin-bottom:15px;}
-        .hero p{font-size:18px;margin-bottom:30px;}
-        .btn{background:#d87030;color:#fff;padding:12px 30px;text-decoration:none;border-radius:3px;}
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#products">Products</a>
+          <a href="#materials">Materials</a>
+          <a href="#oem">OEM Solutions</a>
+          <a href="#factory">Factory</a>
+          <a href="#quality">Quality</a>
+          <a href="#about">About</a>
+        </nav>
 
-        /* 产品板块 */
-        .section{padding:60px 0;}
-        .section-title{text-align:center;font-size:32px;margin-bottom:50px;color:#222;}
-        .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
-        .product-card{border:1px solid #eee;padding:20px;text-align:center;}
-        .product-card h3{margin:15px 0;}
-        .product-card p{color:#666;margin-bottom:20px;}
+        <a class="header-cta" href="#contact">Get a Quote</a>
 
-        /* 优势 */
-        .why-us{background:#f8f8f8;}
-        .advantage-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center;}
-        .adv-item h4{margin:15px 0;font-size:18px;}
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
 
-        /* 关于我们 */
-        .about-text{max-width:800px;margin:auto;text-align:center;font-size:17px;color:#555;}
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="#products">Products</a>
+        <a href="#materials">Materials</a>
+        <a href="#oem">OEM Solutions</a>
+        <a href="#factory">Factory</a>
+        <a href="#quality">Quality</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-        /* 底部 */
-        footer{background:#222;color:#fff;padding:40px 0;text-align:center;}
-        footer p{margin:10px 0;}
-
-        /* 适配手机 */
-        @media(max-width:768px){
-            .product-grid,.advantage-grid{grid-template-columns:1fr;}
-            .hero h1{font-size:28px;}
-            .nav-links a{margin:0 10px;}
-        }
-    </style>
-</head>
-<body>
-<!-- 导航 -->
-<nav>
-    <div class="container">
-        <div class="logo">Anmei Cookware</div>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="products.html">Products</a>
-            <a href="about.html">About Us</a>
-            <a href="contact.html">Contact</a>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="kicker">OEM cookware manufacturer since 2001</p>
+          <h1>Cookware for your market.</h1>
+          <p class="hero-summary">
+            OEM development, sampling and production for brands, importers and
+            distributors worldwide.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact"
+              >Send Your Product Idea</a
+            >
+            <a class="button button-secondary" href="#factory"
+              >See Our Factory</a
+            >
+          </div>
         </div>
-    </div>
-</nav>
 
-<!-- 横幅 -->
-<section class="hero">
-    <div class="container">
-        <h1>Professional Stainless Steel Cookware Manufacturer</h1>
-        <p>OEM & ODM Custom Kitchenware Supplier | Factory Direct Price</p>
-        <a href="contact.html" class="btn">Request A Quote</a>
-    </div>
-</section>
+        <figure class="hero-media">
+          <img
+            src="assets/hero-cookware.jpg"
+            alt="Stainless steel cookware set manufactured by ANMEI"
+            width="1200"
+            height="900"
+            fetchpriority="high"
+          />
+        </figure>
+      </section>
 
-<!-- 产品板块 -->
-<section class="section">
-    <div class="container">
-        <h2 class="section-title">Our Product Lines</h2>
+      <section class="proof-strip" aria-label="Company facts">
+        <div class="proof-item">
+          <strong>2001</strong>
+          <span>Established</span>
+        </div>
+        <div class="proof-item">
+          <strong>1.5M</strong>
+          <span>Pieces annual capacity</span>
+        </div>
+        <div class="proof-item">
+          <strong>25 years</strong>
+          <span>Cookware manufacturing</span>
+        </div>
+        <div class="proof-item">
+          <strong>304 / 316L</strong>
+          <span>Multi-ply material experience</span>
+        </div>
+      </section>
+
+      <section class="section products-section" id="products">
+        <div class="section-heading">
+          <h2>Start with the cookware line you need.</h2>
+          <p>
+            Stainless steel, multi-ply, color finishes and uncoated cookware
+            can be developed around your market position.
+          </p>
+        </div>
+
         <div class="product-grid">
-            <div class="product-card">
-                <h3>Stainless Steel Cookware Sets</h3>
-                <p>Food grade 304/316 stainless steel<br>Fast even heating<br>Suitable for all stoves</p>
-                <a href="products.html" class="btn">View Details</a>
-            </div>
-            <div class="product-card">
-                <h3>Pots & Pans Collection</h3>
-                <p>Multiple sizes for home & hotel<br>Mirror & brushed surface<br>Easy to clean</p>
-                <a href="products.html" class="btn">View Details</a>
-            </div>
-            <div class="product-card">
-                <h3>OEM / ODM Custom Cookware</h3>
-                <p>Custom logo,size,package<br>Private label service<br>Low MOQ bulk order</p>
-                <a href="contact.html" class="btn">Custom Now</a>
-            </div>
+          <a class="product-card product-card-wide" href="#contact">
+            <img
+              src="assets/product-cookware-set.jpg"
+              alt="Coordinated stainless steel cookware set"
+              loading="lazy"
+            />
+            <span class="product-card-copy">
+              <strong>Cookware Sets</strong>
+              <small>Coordinated pots, pans and lids</small>
+            </span>
+          </a>
+
+          <a class="product-card" href="#contact">
+            <img
+              src="assets/product-multilayer.jpg"
+              alt="Multi-ply stainless steel saucepan"
+              loading="lazy"
+            />
+            <span class="product-card-copy">
+              <strong>Multi-ply Cookware</strong>
+              <small>Tri-ply and five-ply structures</small>
+            </span>
+          </a>
+
+          <a class="product-card product-card-tall" href="#contact">
+            <img
+              src="assets/product-wok.jpg"
+              alt="Stainless steel wok with cooked vegetables"
+              loading="lazy"
+            />
+            <span class="product-card-copy">
+              <strong>Woks</strong>
+              <small>Asian cooking formats</small>
+            </span>
+          </a>
+
+          <a class="product-card" href="#contact">
+            <img
+              src="assets/product-frypan.jpg"
+              alt="Frying pan for private-label cookware programs"
+              loading="lazy"
+            />
+            <span class="product-card-copy">
+              <strong>Frying Pans</strong>
+              <small>Coated and uncoated options</small>
+            </span>
+          </a>
+
+          <a class="product-card" href="#contact">
+            <img
+              src="assets/product-steamer.jpg"
+              alt="Stainless steel steamer cookware"
+              loading="lazy"
+            />
+            <span class="product-card-copy">
+              <strong>Steamers and Stockpots</strong>
+              <small>Single and multi-tier systems</small>
+            </span>
+          </a>
         </div>
-    </div>
-</section>
+      </section>
 
-<!-- 优势 -->
-<section class="section why-us">
-    <div class="container">
-        <h2 class="section-title">Why Choose Us</h2>
-        <div class="advantage-grid">
-            <div class="adv-item">
-                <h4>Factory Direct Supply</h4>
-                <p>No middleman,competitive price</p>
-            </div>
-            <div class="adv-item">
-                <h4>Strict Quality Control</h4>
-                <p>100% inspection before shipment</p>
-            </div>
-            <div class="adv-item">
-                <h4>Rich Export Experience</h4>
-                <p>Export to Europe,America,Southeast Asia</p>
-            </div>
-            <div class="adv-item">
-                <h4>24h Professional Support</h4>
-                <p>Fast reply & reliable service</p>
-            </div>
+      <section class="section oem-section" id="oem">
+        <div class="oem-copy">
+          <h2>You bring the direction. We work through the details.</h2>
+          <p>
+            Send a reference product, drawing or target price. Our team reviews
+            structure, surface, logo and packaging before sampling.
+          </p>
+          <a class="text-link" href="#contact">Discuss an OEM project</a>
         </div>
-    </div>
-</section>
 
-<!-- 关于我们 -->
-<section class="section">
-    <div class="container">
-        <h2 class="section-title">About Us</h2>
-        <p class="about-text">
-            Anmei Cookware is a professional kitchenware manufacturer located in Shanghai Chongming Island.
-            We focus on stainless steel cookware development, production and OEM customization.
-            With complete production lines and strict quality system, we supply reliable products for global buyers, brands and distributors.
-        </p>
-    </div>
-</section>
+        <div class="oem-gallery" aria-label="OEM customization options">
+          <figure>
+            <img
+              src="assets/oem-coating.jpg"
+              alt="Cookware coating customization options"
+              loading="lazy"
+            />
+            <figcaption>Coating and interior</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/oem-finish.jpg"
+              alt="Cookware exterior finish customization options"
+              loading="lazy"
+            />
+            <figcaption>Surface and color</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/oem-logo.jpg"
+              alt="Cookware logo customization examples"
+              loading="lazy"
+            />
+            <figcaption>Logo and product details</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/oem-packaging.jpg"
+              alt="Private-label cookware packaging options"
+              loading="lazy"
+            />
+            <figcaption>Retail packaging</figcaption>
+          </figure>
+        </div>
+      </section>
 
-<!-- 底部 -->
-<footer>
-    <div class="container">
-        <h3>Ready To Start Your Custom Project?</h3>
-        <p>Email: lucy.ni@anmeicookware.com</p>
-        <p>WhatsApp: +86 13916054985</p>
-        <p>Address: Chongming Island, Shanghai, China</p>
-    </div>
-</footer>
-</body>
+      <section class="section materials-section" id="materials">
+        <div class="materials-intro">
+          <h2>Materials chosen around use, price and market.</h2>
+          <p>
+            We discuss construction before quoting, so the sample reflects the
+            performance and cost your program needs.
+          </p>
+        </div>
+
+        <div class="material-index">
+          <article>
+            <strong>304 stainless steel</strong>
+            <span>Reliable construction for broad cookware programs.</span>
+          </article>
+          <article>
+            <strong>316L stainless steel</strong>
+            <span>Available for projects with specific material needs.</span>
+          </article>
+          <article>
+            <strong>Tri-ply and five-ply</strong>
+            <span>Layer structures designed for heat response and control.</span>
+          </article>
+          <article>
+            <strong>Impact-bonded base</strong>
+            <span>Flexible body and base combinations for target markets.</span>
+          </article>
+          <article>
+            <strong>Titanium composite</strong>
+            <span>Project review based on structure and process feasibility.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section factory-section" id="factory">
+        <div class="factory-heading">
+          <p class="kicker">Real factory, current photographs</p>
+          <h2>See where your cookware is made.</h2>
+          <p>
+            Forming, pressing, finishing, inspection and warehouse handling are
+            managed at our Shanghai production site.
+          </p>
+        </div>
+
+        <div class="factory-gallery">
+          <figure class="factory-main">
+            <img
+              src="assets/factory-overview.webp"
+              alt="Wide view of ANMEI cookware factory production floor"
+              loading="lazy"
+            />
+            <figcaption>Production floor</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/factory-capacity.webp"
+              alt="Cookware bodies arranged inside the ANMEI factory"
+              loading="lazy"
+            />
+            <figcaption>Production capacity</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/factory-operation.webp"
+              alt="ANMEI worker operating cookware production equipment"
+              loading="lazy"
+            />
+            <figcaption>Skilled operation</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section quality-section" id="quality">
+        <div class="section-heading">
+          <h2>Quality checks stay close to production.</h2>
+          <p>
+            Material, forming and finish are checked during the process, not
+            only after the order is complete.
+          </p>
+        </div>
+
+        <div class="quality-grid">
+          <figure>
+            <img
+              src="assets/factory-forming.webp"
+              alt="Cookware forming process at ANMEI"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Forming check</strong>
+              <span>Shape and surface reviewed during production.</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/factory-press.webp"
+              alt="Hydraulic cookware press inside the ANMEI factory"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Equipment control</strong>
+              <span>Process settings follow the selected structure.</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="assets/factory-qc.webp"
+              alt="ANMEI quality inspector checking a cookware component"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Manual inspection</strong>
+              <span>Visible details are checked before packing.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section compliance-section" id="about">
+        <div class="compliance-copy">
+          <h2>Documentation matched to the selected product.</h2>
+          <p>
+            Certification and test coverage are confirmed against the final
+            material, structure and target market.
+          </p>
+        </div>
+
+        <div class="compliance-list">
+          <div>
+            <strong>ISO 9001</strong>
+            <span>Quality management system</span>
+          </div>
+          <div>
+            <strong>BSCI</strong>
+            <span>Documentation update in progress</span>
+          </div>
+          <div>
+            <strong>FDA support</strong>
+            <span>Confirmed by product and report scope</span>
+          </div>
+          <div>
+            <strong>LFGB support</strong>
+            <span>Confirmed by product and report scope</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="kicker">Planning a cookware project?</p>
+          <h2>Send the product information you already have.</h2>
+          <p>
+            A photo, drawing or target specification is enough to start the
+            discussion.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a
+            class="button button-primary"
+            href="mailto:lucy.ni@anmeicookware.com?subject=OEM%20Cookware%20Project"
+            >Email Lucy Ni</a
+          >
+          <a class="contact-email" href="mailto:lucy.ni@anmeicookware.com"
+            >lucy.ni@anmeicookware.com</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="assets/anmei-logo.png" alt="ANMEI" />
+        <p>Shanghai Anmei Metal Products Co., Ltd.</p>
+      </div>
+      <p>No. 834, Xingdong, Zhongxing Town, Chongming District, Shanghai, China</p>
+      <p>Cookware OEM manufacturing since 2001</p>
+    </footer>
+  </body>
 </html>
